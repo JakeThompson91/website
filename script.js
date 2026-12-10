@@ -69,64 +69,65 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const caseStudies = {
     'b2b-marketplace': {
-      title: 'B2B Marketplace & E-Commerce: Technical Ops Engineer',
-      tags: ['Spacelift', 'Amazon ECS', 'OpenTofu', 'Amazon MSK', 'AWS CodePipeline'],
-      overview: 'Engineered scalable internal systems, cloud infrastructure, and operational automations to support cross-departmental workflows for a global B2B marketplace.',
+      title: 'B2B Marketplace & E-Commerce: Technical Operations Engineer',
+      tags: ['Terraform', 'OpenTofu', 'Amazon EKS', 'Amazon ECS', 'Amazon MSK (Kafka)', 'Spacelift', 'AWS CodePipeline'],
+      overview: 'Engineered internal web applications, containerized AWS platforms, and streaming infrastructure for a global B2B marketplace (Sep 2025 – Jul 2026).',
       challenges: [
-        'Legacy workflows and manual business processes impeding cross-departmental operations.',
-        'Third-party vendor data streaming and integrations requiring secure, granular access controls.',
-        'Expensive legacy Kubernetes (EKS) clusters incurring extended support surcharges.'
+        'Manual business processes and legacy workflows slowing down cross-departmental operations.',
+        'Third-party vendor data streaming requiring public-facing Kafka infrastructure with strict, granular access controls.',
+        'Legacy Amazon EKS clusters incurring extended support surcharges that needed upgrading without disrupting live workloads.'
       ],
       solutions: [
-        'Engineered end-to-end internal web applications using Python and modern web frameworks to automate manual business processes.',
-        'Deployed public-facing Amazon MSK (Managed Streaming for Apache Kafka) clusters with configured granular access controls.',
-        'Updated and modularized Infrastructure-as-Code (IaC) using Terraform and OpenTofu to automate containerized AWS workloads (ECS) and streamline continuous delivery via AWS CodePipeline.'
+        'Built internal web applications to replace manual business processes and legacy workflows across departments.',
+        'Stood up public-facing Amazon MSK (Kafka) clusters with granular access controls for third-party vendor data streaming.',
+        'Upgraded legacy Amazon EKS clusters to supported releases with zero downtime, removing extended support surcharges.',
+        'Modularized Terraform and OpenTofu code to automate Amazon ECS provisioning with continuous delivery via AWS CodePipeline and Spacelift.'
       ],
       impact: [
-        'Reduced monthly cloud infrastructure spend and eliminated extended support surcharges with zero service downtime during EKS upgrades.',
-        'Partnered cross-functionally with non-technical stakeholders to translate complex needs into actionable reporting and scalable tools.',
-        'Modernized legacy operations through comprehensive automation and secure third-party data streaming.'
+        'Cut cloud spend by ~$13.1K/year by eliminating EKS extended support surcharges with zero service downtime.',
+        'Partnered with non-technical stakeholders across departments to turn operational needs into tools, automations, and reporting.',
+        'Standardized ECS infrastructure delivery and enabled secure third-party vendor data streaming.'
       ]
     },
     'gov-migration': {
-      title: 'Gov Financial Services: Cloud Migration',
-      tags: ['AWS Migration', '1,200+ Servers', 'Terraform IaC', 'Gov Compliance', 'CI/CD'],
-      overview: 'Led the migration team responsible for designing, automating, and executing the transition of mission-critical applications and servers into AWS with Terraform IaC.',
+      title: 'Government Financial Services: Cloud Migration Lead',
+      tags: ['AWS Migration', '1,200+ Servers', '30+ Apps', 'Federal & e-QIP', 'Terraform IaC', 'GitLab CI/CD'],
+      overview: 'Led a cross-functional team to migrate 1,200+ servers and 30+ enterprise applications to AWS on a 12-month schedule under federal and financial compliance rules (Jul 2023 – Dec 2024).',
       challenges: [
-        'Strict regulatory compliance, data security, and auditability requirements governing government financial workloads.',
-        'Zero-loss migration of legacy application dependencies across 1,200+ physical and virtual servers.',
-        'Preventing human configuration errors and configuration drift across large-scale infrastructure environments.'
+        'Strict federal and financial regulatory compliance rules (including e-QIP) governing mission-critical workloads.',
+        'Coordinating a cross-functional team to migrate 1,200+ servers and 30+ enterprise applications within a 12-month schedule.',
+        'Eliminating manual deployment errors while establishing repeatable, auditable release processes.'
       ],
       solutions: [
-        'Engineered 100% declarative Infrastructure as Code (IaC) using modular Terraform, standardizing multi-account AWS Landing Zones.',
-        'Integrated automated CI/CD deployment pipelines with static code analysis, security scanning, and automated testing before provisioning.',
-        'Authored end-to-end migration runbooks, architectural blueprints, and operational standard operating procedures (SOPs) for seamless knowledge transfer.'
+        'Designed and deployed the secure AWS environment as code using modular Terraform.',
+        'Added CI/CD deployment pipelines and static code analysis to reduce manual errors and speed up releases.',
+        'Authored architecture documentation, migration runbooks, and operating procedures used for seamless team handoff.'
       ],
       impact: [
-        'Successfully transitioned 1,200+ servers and 30+ applications to AWS with zero security audit findings.',
-        'Accelerated provisioning speed by 60% while eliminating manual configuration discrepancies through automated Terraform pipelines.',
-        'Delivered scalable, cost-optimized, and fully compliant AWS cloud infrastructure on schedule.'
+        'Successfully migrated 1,200+ servers and 30+ enterprise applications to AWS on a 12-month schedule under federal and financial compliance rules.',
+        'Reduced manual configuration errors and accelerated infrastructure releases through CI/CD and static code analysis.',
+        'Delivered full architecture documentation, runbooks, and SOPs enabling smooth long-term operations.'
       ]
     },
     'marine-logistics': {
-      title: 'Marine Logistics: VMware-to-AWS Modernization',
-      tags: ['VMware to AWS', 'Amazon WorkSpaces', 'AWS Lambda', 'CloudWatch'],
-      overview: 'Spearheaded migration from self-hosted VMware to AWS, co-architecting a secure workspace environment and implementing custom serverless Lambda automations to reduce manual IT workload.',
+      title: 'Marine Logistics & Transportation: VMware-to-AWS Modernization',
+      tags: ['VMware to AWS', 'Amazon WorkSpaces', 'AWS Lambda', 'CloudWatch Events', 'AWS Well-Architected'],
+      overview: 'Led a zero-disruption migration from self-hosted VMware to AWS following the AWS Well-Architected Framework, co-architected a 500+ user WorkSpaces platform, and served as primary escalation lead for CloudHesive managed services (Jun 2020 – Jul 2023).',
       challenges: [
-        'Aging on-premise VMware clusters prone to hardware failures and high maintenance overhead.',
-        'Urgent business need for a secure, high-performance remote work solution for 500+ geographically distributed staff.',
-        'Repetitive manual IT operations and operational bottlenecks draining engineering resources.'
+        'Migrating production workloads off self-hosted VMware into AWS with zero disruption to ongoing marine logistics operations.',
+        'Delivering a secure, scalable cloud workspace environment supporting 500+ remote users.',
+        'Time-consuming manual administrative work required each time a new user was onboarded to Amazon WorkSpaces.'
       ],
       solutions: [
-        'Planned and executed seamless live workload migrations from VMware to AWS conforming strictly to AWS Well-Architected principles.',
-        'Co-architected and deployed a scalable, secure Cloud Workspace environment for 500+ end-users with centralized IAM and MFA security policies.',
-        'Engineered custom AWS Lambda event-driven functions triggered by CloudWatch Events to automate routine server management, snapshots, and maintenance tasks.',
-        'Served as the primary Tier-3 technical escalation authority for CloudHesive MSP operations, resolving critical incidents with minimal MTTR.'
+        'Led the migration from self-hosted VMware to AWS following the AWS Well-Architected Framework with no disruption to operations.',
+        'Co-architected and deployed a secure Amazon WorkSpaces environment supporting 500+ users.',
+        'Automated routine administrative tasks using AWS Lambda and CloudWatch Events to streamline WorkSpace user onboarding.',
+        'Served as the primary technical escalation point for CloudHesive\'s managed services practice.'
       ],
       impact: [
-        'Eliminated on-premise data center hardware costs and achieved high availability across multi-AZ AWS infrastructure.',
-        'Empowered seamless remote collaboration and enhanced employee mobility for 500+ users worldwide.',
-        'Reduced recurring manual IT operations by 40%+ through serverless Lambda automations.'
+        'Completed the VMware-to-AWS migration with zero operational disruption.',
+        'Reduced onboarding effort by 30 minutes per user onboarded to the customer\'s WorkSpaces environment through Lambda and CloudWatch automation.',
+        'Enabled secure remote work at scale for 500+ users while backing MSP operations as primary technical escalation point.'
       ]
     }
   };
