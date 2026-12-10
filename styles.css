@@ -555,8 +555,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .resume-pillars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 32px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
 }
 
 .discipline-card {
@@ -862,6 +862,72 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--text-muted);
 }
 
+.education-banner {
+  margin-top: 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-cloud);
+  border-radius: var(--radius-lg);
+  padding: 24px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  transition: all var(--transition-fast);
+}
+
+.education-banner:hover {
+  border-color: var(--border-medium);
+  border-left-color: var(--accent-cloud);
+}
+
+.education-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.education-icon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.education-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--accent-cloud);
+  margin-bottom: 4px;
+}
+
+.education-degree {
+  font-size: 1.125rem;
+}
+
+.education-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.education-school {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.education-year {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  padding: 4px 10px;
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+}
+
 /* ==========================================================================
    PERSONAL & HOBBIES SECTION
    ========================================================================== */
@@ -1009,6 +1075,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 768px) {
+  .resume-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 14px;
+  }
+
   .github-showcase-card {
     flex-direction: column;
     align-items: flex-start;
